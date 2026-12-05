@@ -4,7 +4,7 @@ mod year_2026;
 use year_2026 as current_year;
 
 fn main() {
-    let current_day = 4;
+    let current_day = 5;
     match current_day {
         1 => {
             current_year::day_001::part_1();
@@ -22,10 +22,10 @@ fn main() {
             current_year::day_004::part_1();
             current_year::day_004::part_2();
         }
-        // 5 => {
-        //     current_year::day_005::part_1();
-        //     current_year::day_005::part_2();
-        // }
+        5 => {
+            current_year::day_005::part_1();
+            current_year::day_005::part_2();
+        }
         // 6 => {
         //     current_year::day_006::part_1();
         //     current_year::day_006::part_2();

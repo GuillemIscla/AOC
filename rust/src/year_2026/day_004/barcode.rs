@@ -69,7 +69,7 @@ impl Barcode {
                 let num_patterns_in_raw: usize = raw.len() / pattern.len();
                 match color_in_pattern {
                     // When in the pattern we have a fixed color,
-                    // we need to make sure it matches the barcode colors that use it.
+                    // we need to make sure it matches the barcode colors that use it,
                     // if in the barcode is None, we are ok with that too
                     Some(_) => (0..num_patterns_in_raw).all(|k| {
                         let index = index_in_pattern + k * pattern.len();
