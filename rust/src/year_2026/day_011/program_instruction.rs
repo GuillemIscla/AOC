@@ -390,6 +390,7 @@ impl ProgramInstruction {
     }
 
     //Slow function to solve the problem but useful for debugging
+    #[allow(dead_code)]
     pub fn process_un_compute_slow(program_instructions: Vec<ProgramInstruction>, acc: i64) -> i64 {
         match program_instructions.split_last() {
             Some((last, rest)) => last
@@ -404,6 +405,7 @@ impl ProgramInstruction {
     }
 
     //Slow function to solve the problem but useful for debugging
+    #[allow(dead_code)]
     pub fn un_compute(&self, acc: i64) -> Vec<i64> {
         let ProgramInstruction {
             value,
