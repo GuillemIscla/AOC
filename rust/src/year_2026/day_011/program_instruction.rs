@@ -348,7 +348,8 @@ impl ProgramInstruction {
                 is_greater,
                 compare_value,
             }) => {
-                // 1 is when the condition is not fulfilled. 2 is when the condition is fulfilled
+                // 1 is when the condition is not fulfilled. 2 is when the condition is fulfilled.
+                // What we are doing here is defining the segments where we want no solutions
                 let (restrict_1, restrict_2) = if is_greater {
                     (
                         Some((
