@@ -139,9 +139,6 @@ impl SolutionLine {
         shift: i64,
         restrict: Option<(SegmentBound, SegmentBound)>,
     ) -> SolutionLine {
-        // println!(
-        //     "In transform: self: {self:?}, flip: {flip}, shift: {shift}, restrict: {restrict:?}"
-        // );
         let mut restricted_line = match restrict.clone() {
             Some((lower, upper)) => {
                 if lower == SegmentBound::MinusInfinite
@@ -324,7 +321,7 @@ impl ProgramInstruction {
         } else {
             return io::Result::Err(io::Error::new(
                 ErrorKind::InvalidData,
-                format!("Invalid input to build a MicrowaveInstruction {}", s),
+                format!("Invalid input to build a ProgramInstruction {}", s),
             ));
         }
     }
